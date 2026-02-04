@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+mysql-connector-python
+pydantic-settings
+python-dotenv
+httpx
+beautifulsoup4
+openai
+anthropic
